@@ -135,22 +135,22 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   playerMacheteController: {fileID: 0}
   playerInHitZone: 0
+  persistentState: {fileID: 0}
+  damageableObjectData: {fileID: 11400000, guid: d6cbbce4c45b0ef4f84cdfa3452cc92d, type: 2}
   hits: 0
-  hitsToComplete: 4
   undamaged:
   - {fileID: 1728192378143708087}
   damaged: {fileID: 138855260545432175}
-  objectStages:
-  - {fileID: 1537106320442311239}
-  - {fileID: 2383029526925214313}
-  - {fileID: 6021555410620556954}
+  hideDamagedSpritesOnAwake: 0
+  physicalCollider: {fileID: 1064235415253134477}
+  hitZone: {fileID: 3068690658549978083}
+  damagedStages: []
   animator: {fileID: 6930270261467547860}
   impactBurst: {fileID: 8481210352796005327}
   impactBurstName: ShowImpactBurst
   shakeObject: {fileID: 6503402112139722183}
-  physicalCollider: {fileID: 1064235415253134477}
-  hitZone: {fileID: 3068690658549978083}
   spawnResource: {fileID: 0}
+  showDebug: 0
 --- !u!114 &2195632018422475793
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -164,6 +164,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   objectID: Cliff_Brambles_1
+  persistence: 1
   originalState: {fileID: 1728192378143708087}
   changedState: {fileID: 138855260545432175}
   objectsToDisable:
@@ -172,6 +173,11 @@ MonoBehaviour:
   - {fileID: 1537106320442311239}
   - {fileID: 2383029526925214313}
   - {fileID: 6021555410620556954}
+  daysToRegrow: 0
+  currentDay: 0
+  objectsToRefresh: []
+  testRegrowth: 0
+  testRegrowDelay: 2
 --- !u!114 &6503402112139722183
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -698,6 +704,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   playerMacheteController: {fileID: 0}
   damageableObject: {fileID: 46025921454882717}
+  showDebug: 0
 --- !u!1 &4648827681000930704
 GameObject:
   m_ObjectHideFlags: 0

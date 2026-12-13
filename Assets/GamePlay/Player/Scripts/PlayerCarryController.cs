@@ -12,7 +12,8 @@ public class PlayerCarryController : MonoBehaviour
 
     [Header("Player States")]
     [SerializeField] private PlayerActionState actionState;
-    [SerializeField] private PlayerSatietyState satietyState;
+    [SerializeField] private PlayerNeedState satietyState;
+    [SerializeField] private PlayerNeedState energyState;
 
     // Carryable Object
     [Header("Object References")]
@@ -70,7 +71,16 @@ public class PlayerCarryController : MonoBehaviour
         if (!inventoryState) inventoryState = GetComponent<PlayerInventoryState>();
         if (!resourceChoiceController) resourceChoiceController = GetComponent<ResourceChoiceController>();
         if (!inventoryManager) inventoryManager = GetComponent<InventoryManager>();
-        if (!satietyState) satietyState = GetComponent<PlayerSatietyState>();
+        if (!satietyState)
+        {
+            Debug.LogError("PlayerNeedState for satiety not wired up", this);
+            return;
+        }
+        if (!energyState)
+        {
+            Debug.LogError("PlayerNeedState for energy not wired up", this);
+            return;
+        }
     }
 
     // Always update the hold anchor and object sorting when carrying
@@ -254,10 +264,13 @@ public class PlayerCarryController : MonoBehaviour
     {
         if (carryableObjectController == null) return;
         if (satietyState == null) return;
-        if(carryingsr == null) return;
+        if (carryingsr == null) return;
 
-        float restorationPoints = carryableObjectController.ReceivableController.SatietyRestoration;
-        satietyState.RestoreSatiety(restorationPoints);
+        float satietyPoints = carryableObjectController.ReceivableController.SatietyRestoration;
+        satietyState.Restore(satietyPoints);
+
+        float energyPoints = carryableObjectController.ReceivableController.EnergyRestoration;
+        energyState.Restore(energyPoints);
 
         carryableObjectController.DestroyObject();
         EndCarry();

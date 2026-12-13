@@ -886,8 +886,8 @@ MonoBehaviour:
   playerMacheteController: {fileID: 0}
   playerInHitZone: 0
   persistentState: {fileID: 0}
+  damageableObjectData: {fileID: 11400000, guid: c79b6659a9c2b614b8a82ba07ebb93f5, type: 2}
   hits: 0
-  hitsToComplete: 4
   undamaged:
   - {fileID: 8100933943261212959}
   - {fileID: 9166947832799157959}

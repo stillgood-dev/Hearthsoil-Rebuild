@@ -10,6 +10,11 @@ public class PlayerAxeController : MonoBehaviour
     [SerializeField] private Animator animator;
     [SerializeField] private FacingDirection faceDir;
     [SerializeField] private Vector2 toLog;
+
+    // need to add this functionality later
+    //[Header("Exertion")]
+    //[SerializeField] private PlayerExertionController exertion;
+    //[SerializeField] private float baseCost = 1f;
     public FacingDirection FaceDir => faceDir;
 
     [Header("Axe Refs")]

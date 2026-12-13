@@ -16,7 +16,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &277488378024362725
 Transform:
   m_ObjectHideFlags: 0
@@ -385,16 +385,13 @@ MonoBehaviour:
   heldSR: {fileID: 5006731529750382580}
   isSatchel: 1
   receivableObjectCollider: {fileID: 0}
-  animator: {fileID: 0}
-  receivableObjectAnimationName: 
-  receivableObjectIdleAnimationName: 
+  animator: {fileID: 2332639689797282013}
+  receivableObjectAnimationName: ReceiveSatchel
+  receivableObjectIdleAnimationName: IdleSatchel
   receivableObjectName: Satchel of Echoes
   carryableController: {fileID: 0}
-  isTool: 0
   toolType: 0
-  resourceType: 0
-  isEdible: 0
-  isStorable: 0
+  resourceData: {fileID: 11400000, guid: a25f0f8219c77fc47a16b5f261ed4706, type: 2}
 --- !u!114 &377314346495161308
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -409,3 +406,4 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   objectID: Satchel_World
   objectToDisable: {fileID: 2604080534660603037}
+  debug: 0

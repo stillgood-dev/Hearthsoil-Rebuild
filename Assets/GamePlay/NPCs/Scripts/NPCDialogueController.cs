@@ -80,7 +80,7 @@ public class NPCDialogueController : MonoBehaviour
     }
 
     // public method for how the dialogue will be displayed when it's running
-    public void DisplayDialogue(string speakerName, string dialogue)
+    private void DisplayDialogue(string speakerName, string dialogue)
     {
         // set the current speaker
         SetSpeaker(speakerName);

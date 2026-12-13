@@ -349,20 +349,22 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   playerMacheteController: {fileID: 0}
   playerInHitZone: 0
+  persistentState: {fileID: 0}
+  damageableObjectData: {fileID: 11400000, guid: edd2314e9ad5eb14dbee205c4a299a77, type: 2}
   hits: 0
-  hitsToComplete: 2
   undamaged:
   - {fileID: 987415173674382404}
   damaged: {fileID: 587435454292388315}
   hideDamagedSpritesOnAwake: 1
+  physicalCollider: {fileID: 6994644342301471917}
+  hitZone: {fileID: 1772203287522750677}
   damagedStages: []
   animator: {fileID: 0}
   impactBurst: {fileID: 0}
   impactBurstName: ShowImpactBurst
   shakeObject: {fileID: 2459597951480992134}
-  physicalCollider: {fileID: 6994644342301471917}
-  hitZone: {fileID: 1772203287522750677}
   spawnResource: {fileID: 0}
+  showDebug: 0
 --- !u!114 &2459597951480992134
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -392,11 +394,17 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   objectID: CliffRoot
+  persistence: 1
   originalState: {fileID: 987415173674382404}
   changedState: {fileID: 587435454292388315}
   objectsToDisable:
   - {fileID: 1772203287522750677}
   - {fileID: 6994644342301471917}
+  daysToRegrow: 0
+  currentDay: 0
+  objectsToRefresh: []
+  testRegrowth: 0
+  testRegrowDelay: 2
 --- !u!1 &5680720574729051864
 GameObject:
   m_ObjectHideFlags: 0

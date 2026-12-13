@@ -17,4 +17,5 @@ MonoBehaviour:
   inventorySprite: {fileID: -2287034984414364224, guid: f6429650d2cd3214a97a184cfe3bc460, type: 3}
   isEdible: 1
   satietyRestoration: 5
+  energyRestoration: 2.5
   isStorable: 1

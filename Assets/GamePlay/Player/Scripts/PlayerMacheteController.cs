@@ -9,6 +9,10 @@ public class PlayerMacheteController : MonoBehaviour
     [SerializeField] private PlayerController playerController;
     [SerializeField] private PlayerActionState playerActionState;
 
+    [Header("Exertion")]
+    [SerializeField] private PlayerExertionController exertion;
+    [SerializeField] private float baseCost = 0.5f;
+
     [Header("Debugging")]
     [SerializeField] private Animator animator;
     [SerializeField] private FacingDirection faceDir;
@@ -35,6 +39,7 @@ public class PlayerMacheteController : MonoBehaviour
         if (!playerController) playerController = GetComponent<PlayerController>();
         if (!animator) animator = GetComponent<Animator>();
         if (!playerActionState) playerActionState = GetComponent<PlayerActionState>();
+        if (!exertion) exertion = GetComponent<PlayerExertionController>();
     }
 
 
@@ -116,6 +121,8 @@ public class PlayerMacheteController : MonoBehaviour
     {
         if (hitMultipleTargets)
         {
+            bool hitSomething = false;
+
             for (int i = hitTargets.Count - 1; i >= 0; i--)
             {
                 if (hitTargets[i] == null)
@@ -124,14 +131,29 @@ public class PlayerMacheteController : MonoBehaviour
                     continue;
                 }
 
+                exertion.ApplyExertion(baseCost, hitTargets[i].ExertionMultiplier);
                 hitTargets[i].RegisterHit();
+                hitSomething = true;
+            }
+
+            if (!hitSomething)
+            {
+                exertion.ApplyExertion(baseCost, 1f);
             }
 
             return;
         }
 
-        if (lockedObject == null) return;
-        lockedObject.RegisterHit();
+        if(lockedObject != null)
+        {
+            exertion.ApplyExertion(baseCost, lockedObject.ExertionMultiplier);
+            lockedObject.RegisterHit();
+            
+        } else
+        {
+            exertion.ApplyExertion(baseCost, 1f);
+        }
+
     }
 
     public void EndSwing()

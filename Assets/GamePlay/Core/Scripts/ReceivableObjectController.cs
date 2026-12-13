@@ -36,6 +36,10 @@ public class ReceivableObjectController : MonoBehaviour
     public bool IsEdible => resourceData != null && resourceData.isEdible;
     public bool IsStorable => resourceData != null && resourceData.isStorable;
     public ResourceType ResourceType => resourceData.resourceType;
+
+    public float EnergyRestoration => resourceData != null 
+        ? resourceData.energyRestoration
+        : 0f;
     public float SatietyRestoration => resourceData != null 
         ? resourceData.satietyRestoration 
         : 0f;

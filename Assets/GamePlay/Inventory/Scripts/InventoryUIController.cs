@@ -1,4 +1,6 @@
 using UnityEngine;
+using TMPro; // for type-writer effects
+
 
 public class InventoryUIController : MonoBehaviour
 {
@@ -15,6 +17,10 @@ public class InventoryUIController : MonoBehaviour
     [Tooltip("Must be in same order as toolIcons")]
     [SerializeField] private EquippedTool[] toolTypes;
     [SerializeField] private GameObject[] resourceIcons;
+
+    [Header("Resource Quantities")]
+    [Tooltip("Must be in same order as resourceIcons")]
+    [SerializeField] private TextMeshProUGUI[] resourceQuantities;
 
     public bool IsOpen => inventoryCanvas.activeSelf;
     public GameObject[] ToolIcons => toolIcons;
@@ -112,6 +118,7 @@ public class InventoryUIController : MonoBehaviour
             if(resource.discovered && resource.quantity > 0)
             {
                 resourceIcons[i].SetActive(true);
+                resourceQuantities[i].text = resource.quantity.ToString();
             }
             else
             {

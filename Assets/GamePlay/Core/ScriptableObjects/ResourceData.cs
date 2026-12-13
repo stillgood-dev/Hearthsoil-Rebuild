@@ -12,6 +12,7 @@ public class ResourceData : ScriptableObject
     [Header("Consumption")]
     public bool isEdible;
     public float satietyRestoration;
+    public float energyRestoration;
 
     [Header("Storage")]
     public bool isStorable = true;

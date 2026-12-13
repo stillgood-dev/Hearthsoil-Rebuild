@@ -411,8 +411,8 @@ MonoBehaviour:
   playerMacheteController: {fileID: 0}
   playerInHitZone: 0
   persistentState: {fileID: 6601946335702961348}
+  damageableObjectData: {fileID: 11400000, guid: 4c54ed6c13d5dc5499c2ad6952a4885c, type: 2}
   hits: 0
-  hitsToComplete: 1
   undamaged:
   - {fileID: 199319651649042635}
   damaged: {fileID: 7673806157567831225}
@@ -631,6 +631,7 @@ MonoBehaviour:
   fadeZone: {fileID: 4855131963748636308}
   occluderSortingLayer: Occluders
   objectSortingLayer: Obstacles
+  occluderSortingOrder: 0
   alpha: 1
 --- !u!1 &7035554175570608790
 GameObject:

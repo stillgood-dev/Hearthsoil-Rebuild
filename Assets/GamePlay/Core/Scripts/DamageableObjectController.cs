@@ -1,5 +1,4 @@
 using UnityEngine;
-using System.Collections;
 
 public class DamageableObjectController : MonoBehaviour
 {
@@ -10,9 +9,9 @@ public class DamageableObjectController : MonoBehaviour
     [Header("Persistence")]
     [SerializeField] private PersistentStateObject persistentState;
 
-    [Header("Hit Parameters")]
+    [Header("Damage Parameters")]
+    [SerializeField] private DamageableObjectData damageableObjectData;
     [SerializeField] private int hits;
-    [SerializeField] private int hitsToComplete = 3;
 
     [Header("Sprites")]
     [SerializeField] private GameObject[] undamaged;
@@ -38,6 +37,10 @@ public class DamageableObjectController : MonoBehaviour
 
     [Header("Debug")]
     [SerializeField] private bool showDebug = false;
+
+    public float ExertionMultiplier => damageableObjectData != null
+        ? damageableObjectData.exertionMultiplier :
+        0f;
 
     private void Awake()
     {
@@ -68,7 +71,7 @@ public class DamageableObjectController : MonoBehaviour
     {
         if (persistentState != null && persistentState.HasChanged())
         {
-            spawnResource?.RestoreResources(hitsToComplete);
+            spawnResource?.RestoreResources(damageableObjectData.hitsToComplete);
         }
     }
 
@@ -89,7 +92,7 @@ public class DamageableObjectController : MonoBehaviour
     {
         hits++;
 
-        if (hits >= hitsToComplete)
+        if (hits >= damageableObjectData.hitsToComplete)
         {
             if (animator != null)
                 animator.SetTrigger(impactBurstName);
