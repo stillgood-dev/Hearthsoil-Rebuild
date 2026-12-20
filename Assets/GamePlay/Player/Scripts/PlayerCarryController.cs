@@ -26,6 +26,7 @@ public class PlayerCarryController : MonoBehaviour
     [Header("UI References")]
     [SerializeField] private ResourceChoiceUI resourceChoiceUI;
     [SerializeField] private PlayerInventoryState inventoryState;
+    [SerializeField] private NotificationUI notificationUI;
 
     // facing parameters so we can update the object's position in the world when the player is carrying
     [Header("Facing References")]
@@ -71,6 +72,11 @@ public class PlayerCarryController : MonoBehaviour
         if (!inventoryState) inventoryState = GetComponent<PlayerInventoryState>();
         if (!resourceChoiceController) resourceChoiceController = GetComponent<ResourceChoiceController>();
         if (!inventoryManager) inventoryManager = GetComponent<InventoryManager>();
+        if (!notificationUI)
+        {
+            Debug.LogError("NotificationUI not wired up for", this);
+        }
+        
         if (!satietyState)
         {
             Debug.LogError("PlayerNeedState for satiety not wired up", this);
@@ -141,7 +147,15 @@ public class PlayerCarryController : MonoBehaviour
         
         if (carryableObjectController == null) return false;
         if (holdAnchor == null) return false;
-        if (resourceChoiceController == null) return false; 
+        if (resourceChoiceController == null) return false;
+        if (notificationUI == null) return false;
+
+        if (notificationUI.IsOpen)
+        {
+            notificationUI.Hide();
+            actionState.SetActionState(PlayerState.Carrying);
+            return true;
+        }
 
         // choice menu already open?
         if (resourceChoiceController.IsOpen)
@@ -249,9 +263,21 @@ public class PlayerCarryController : MonoBehaviour
         if (carryableObjectController == null) return;
         if (inventoryManager == null) return;
         if (carryingsr == null) return;
+        if (notificationUI == null) return;
 
         ResourceType resource = carryableObjectController.ReceivableController.ResourceType;
-        inventoryManager.AddResource(resource);
+        // bail out if there's no space to store
+        if (inventoryManager.GetAvailableSpace(resource) <= 0)
+        {
+            actionState.SetActionState(PlayerState.Notifying);
+            string resourceNamePlural = 
+                carryableObjectController.ReceivableController.ResourceData.resourceNamePlural;
+            notificationUI.Show($"There's no more room for {resourceNamePlural.ToLower()}!");
+            return;
+        }
+
+        // add resource and destroy the object only if successfully added (returns a value > 0)
+        if (inventoryManager.AddResource(resource) <= 0) return;
 
         carryableObjectController.DestroyObject();
 

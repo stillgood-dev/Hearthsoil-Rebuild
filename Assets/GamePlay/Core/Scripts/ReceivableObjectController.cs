@@ -29,6 +29,8 @@ public class ReceivableObjectController : MonoBehaviour
     [Header("Resource References")]
     [SerializeField] private ResourceData resourceData;
 
+    public ResourceData ResourceData => resourceData;
+
     // make resource data public
     public bool IsTool => toolType != EquippedTool.None;
     public EquippedTool ToolType => toolType;

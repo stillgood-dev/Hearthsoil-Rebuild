@@ -10,7 +10,7 @@ public enum PlayerState
     Macheting,
     Hoeing,
     Tilling, // walking while hoeing
-    Interacting,
+    Notifying,
     Dialogue,
     Inventory
 }
@@ -28,7 +28,6 @@ public class PlayerActionState : MonoBehaviour
         state == PlayerState.Macheting ||
         state == PlayerState.Hoeing ||
         state == PlayerState.Tilling ||
-        state == PlayerState.Interacting ||
         state == PlayerState.Carrying ||
         state == PlayerState.Inventory;
 
@@ -37,7 +36,7 @@ public class PlayerActionState : MonoBehaviour
         state == PlayerState.Chopping ||
         state == PlayerState.Macheting ||
         state == PlayerState.Hoeing ||
-        state == PlayerState.Interacting ||
+        state == PlayerState.Notifying ||
         state == PlayerState.Inventory ||
         state == PlayerState.Dialogue;
 

@@ -9,6 +9,9 @@ public class InventoryManager : MonoBehaviour
     [Header("Tools")]
     [SerializeField] private List<EquippedTool> tools = new();
 
+    [Header("Parameter")]
+    [SerializeField] private int maxQuantity = 20;
+
     [Header("Debug")]
     [SerializeField] private bool testTool = false;
     [SerializeField] private EquippedTool testToolType = EquippedTool.None;
@@ -21,6 +24,18 @@ public class InventoryManager : MonoBehaviour
         {
             AddTool(testToolType);
         }
+    }
+
+    public int GetAvailableSpace(ResourceType resourceType)
+    {
+        foreach (InventoryResource resource in resources)
+        {
+            if(resource.resourceType == resourceType)
+            {
+                return Mathf.Max(0, maxQuantity - resource.quantity);
+            }
+        }
+        return 0;
     }
 
     // add tool to player inventory
@@ -64,17 +79,25 @@ public class InventoryManager : MonoBehaviour
         }
     }
 
-    public void AddResource(ResourceType resourceType, int amount = 1)
+    public int AddResource(ResourceType resourceType, int amount = 1)
     {
-        foreach(InventoryResource resource in resources)
+        if (amount <= 0) return 0;
+
+        foreach (InventoryResource resource in resources)
         {
             if(resource.resourceType == resourceType)
             {
-                resource.quantity = Mathf.Max(0, resource.quantity + amount);
-                return;
+                int availableSpace = Mathf.Max(0, maxQuantity - resource.quantity);
+                int amountToStore = Mathf.Min(amount, availableSpace);
+
+                resource.quantity += amountToStore;
+
+                return amountToStore;
             }
         }
+        return 0;
     }
+
 
     public void DepleteResource(ResourceType resourceType, int amount = 1)
     {

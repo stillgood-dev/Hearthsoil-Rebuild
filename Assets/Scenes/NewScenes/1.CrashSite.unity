@@ -2612,10 +2612,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 2910117049596763543, guid: 014d0faf53466834fb7069c920d3e46c, type: 3}
-      propertyPath: satietyState
+    - target: {fileID: 3978414546688770538, guid: 014d0faf53466834fb7069c920d3e46c, type: 3}
+      propertyPath: equippedTool
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 8749025356322104232, guid: 014d0faf53466834fb7069c920d3e46c, type: 3}
+      propertyPath: notificationUI
       value: 
-      objectReference: {fileID: 1663378590}
+      objectReference: {fileID: 1587728296}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -2747,6 +2751,17 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 974215491a4e7a141874979ec0c5fd92, type: 3}
+--- !u!114 &1587728296 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 2750040100564039376, guid: 014d0faf53466834fb7069c920d3e46c, type: 3}
+  m_PrefabInstance: {fileID: 1547522038}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8b54ec89be6efa141a4074c7f5801776, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1 &1602367100
 GameObject:
   m_ObjectHideFlags: 0
@@ -3690,17 +3705,6 @@ Transform:
   - {fileID: 505436950}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &1663378590 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 4099349899538441963, guid: 014d0faf53466834fb7069c920d3e46c, type: 3}
-  m_PrefabInstance: {fileID: 1547522038}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: a0e5e1219cbd4a242bfcacb31aad70a1, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
 --- !u!1 &1669080294
 GameObject:
   m_ObjectHideFlags: 0
@@ -4035,6 +4039,71 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   environment: 0
+--- !u!1001 &1923777230
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 740943076133353676, guid: 9e6e541b707e5d34491976dad126071b, type: 3}
+      propertyPath: spawnerID
+      value: BrambleberryBush_CrashSite
+      objectReference: {fileID: 0}
+    - target: {fileID: 3967551271800386504, guid: 9e6e541b707e5d34491976dad126071b, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -0.29742444
+      objectReference: {fileID: 0}
+    - target: {fileID: 3967551271800386504, guid: 9e6e541b707e5d34491976dad126071b, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -0.42626786
+      objectReference: {fileID: 0}
+    - target: {fileID: 3967551271800386504, guid: 9e6e541b707e5d34491976dad126071b, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3967551271800386504, guid: 9e6e541b707e5d34491976dad126071b, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3967551271800386504, guid: 9e6e541b707e5d34491976dad126071b, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3967551271800386504, guid: 9e6e541b707e5d34491976dad126071b, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3967551271800386504, guid: 9e6e541b707e5d34491976dad126071b, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3967551271800386504, guid: 9e6e541b707e5d34491976dad126071b, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3967551271800386504, guid: 9e6e541b707e5d34491976dad126071b, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3967551271800386504, guid: 9e6e541b707e5d34491976dad126071b, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6512764110064986862, guid: 9e6e541b707e5d34491976dad126071b, type: 3}
+      propertyPath: objectID
+      value: BrambleberryBush_CrashSite
+      objectReference: {fileID: 0}
+    - target: {fileID: 8754987519647326063, guid: 9e6e541b707e5d34491976dad126071b, type: 3}
+      propertyPath: m_Name
+      value: BrambleberryBush
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 9e6e541b707e5d34491976dad126071b, type: 3}
 --- !u!1 &1937304972
 GameObject:
   m_ObjectHideFlags: 0
@@ -4729,3 +4798,4 @@ SceneRoots:
   - {fileID: 9033909449613067244}
   - {fileID: 1516569309}
   - {fileID: 1937304975}
+  - {fileID: 1923777230}

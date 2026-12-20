@@ -7,6 +7,7 @@ public class ResourceData : ScriptableObject
     [Header("Resource")]
     public ResourceType resourceType;
     public string resourceName;
+    public string resourceNamePlural;
     public Sprite inventorySprite;
 
     [Header("Consumption")]
@@ -16,4 +17,5 @@ public class ResourceData : ScriptableObject
 
     [Header("Storage")]
     public bool isStorable = true;
+    public bool canStoreInBasket = false;
 }

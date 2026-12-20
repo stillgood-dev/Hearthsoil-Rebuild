@@ -142,7 +142,7 @@ public class PlayerReceiveController : MonoBehaviour
                 receivingObject = false;
                 receivableObject = null;
 
-                return true; // stop here, carryable object controller's got it now
+                return true; // stop here, carryable object controller's got it now (in PlayerActionCoordinator)
             }
         }
 
