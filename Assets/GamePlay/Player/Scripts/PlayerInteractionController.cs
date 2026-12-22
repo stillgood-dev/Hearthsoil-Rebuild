@@ -35,27 +35,30 @@ public class PlayerInteractionController : MonoBehaviour
     {
         if (showDebug) Debug.Log("INTERACT PRESSED");
 
-        // 1. Handle sign interaction.
+        // Handle notifications
+        if (actionCoordinator.HandleActiveNotification()) return;
+
+        // Handle sign interaction.
         if (currentSign != null)
         {
             actionCoordinator.HandleSign(currentSign);
             return; // don't fall through to next action
         }
 
-        // 2. Handle NPC dialogue
+        // Handle NPC dialogue
         if (currentNPC != null)
         {
             actionCoordinator.HandleDialogue(currentNPC);
             return;
         }
 
-        // 3. Open a door if there's a door to open.
+        // Open a door if there's a door to open.
         if (actionCoordinator.HandleDoor()) return;
 
-        // 4. Light a candle or lantern.
+        //  Light a candle or lantern.
         if (actionCoordinator.HandleLight()) return;
 
-        // 5. Block other busy states, but allow multi-step
+        // Block other busy states, but allow multi-step
         // Receiving and Carrying interactions to continue.
         if (playerActionState.IsBusy &&
             playerActionState.State != PlayerState.Receiving &&
@@ -67,25 +70,28 @@ public class PlayerInteractionController : MonoBehaviour
             return;
         }
 
-        // 6. If already carrying, Carry gets first priority.
+        // If already carrying, Carry gets first priority.
         if (playerActionState.State == PlayerState.Carrying)
         {
             if (actionCoordinator.HandleCarry()) return;
             
         }
 
-        // 7. Otherwise let Receive handle the interaction.
+        // Handle sleeping interaction.
+        if (actionCoordinator.HandleSleep()) return;
+
+        // Otherwise let Receive handle the interaction.
         if (actionCoordinator.HandleReceive()) return;
 
 
-        // 8. Carry interaction.
+        // Carry interaction.
         if (actionCoordinator.HandleCarry()) return;
 
 
-        // 9. Try receiving a new object if Carry didn't handle it.
+        // Try receiving a new object if Carry didn't handle it.
         if (actionCoordinator.HandleReceive()) return;
 
-        // 10. Tool use last.
+        // Tool use last.
 
         // Only allow tools if player is outside.
         if (playerEnvironment != null &&

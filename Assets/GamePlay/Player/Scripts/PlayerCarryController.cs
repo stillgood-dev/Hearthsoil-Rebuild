@@ -62,7 +62,7 @@ public class PlayerCarryController : MonoBehaviour
     [Header("Debug")]
     [SerializeField] private bool debug = false;
 
-   
+    public bool IsCarrying => isCarrying;
 
     private void Awake()
     {
@@ -150,6 +150,7 @@ public class PlayerCarryController : MonoBehaviour
         if (resourceChoiceController == null) return false;
         if (notificationUI == null) return false;
 
+        // notification menu already open?
         if (notificationUI.IsOpen)
         {
             notificationUI.Hide();

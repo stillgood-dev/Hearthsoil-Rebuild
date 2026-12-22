@@ -29,6 +29,7 @@ public class PlayerActionState : MonoBehaviour
         state == PlayerState.Hoeing ||
         state == PlayerState.Tilling ||
         state == PlayerState.Carrying ||
+        state == PlayerState.Notifying ||
         state == PlayerState.Inventory;
 
     public bool LockMovement =>

@@ -26,6 +26,7 @@ public class PlayerController : MonoBehaviour
 
     [Header("UI References")]
     [SerializeField] private ResourceChoiceUI resourceChoiceUI;
+    [SerializeField] private NotificationUI notificationUI;
 
     [Header("Debug")]
     [SerializeField] private bool showDebugMessages;
@@ -56,6 +57,9 @@ public class PlayerController : MonoBehaviour
 
         if (!resourceChoiceUI)
             resourceChoiceUI = GetComponentInChildren<ResourceChoiceUI>(true);
+
+        if(!notificationUI)
+            notificationUI = GetComponentInChildren<NotificationUI>(true);
     }
 
     private void Update()
@@ -176,6 +180,22 @@ public class PlayerController : MonoBehaviour
             else if (input.x < -0.5f)
             {
                 resourceChoiceUI.MoveSelection(-1);
+            }
+
+            movementInput = Vector2.zero;
+            return;
+        }
+
+        // Navigate notification choice instead of moving player
+        if(notificationUI != null && notificationUI.IsOpen)
+        {
+            if (input.x > 0.5f)
+            {
+                notificationUI.MoveSelection(1);
+            }
+            else if (input.x < -0.5f)
+            {
+                notificationUI.MoveSelection(-1);
             }
 
             movementInput = Vector2.zero;
