@@ -16,9 +16,10 @@ public class ResourceChoiceUI : MonoBehaviour
     private bool canEat;
     private bool canDrop;
     private bool canStore;
-    public bool IsOpen => choiceRoot.activeSelf;
+    public bool IsOpen => choiceRoot.activeSelf && notificationPanel.activeSelf;
 
     [Header("UI References")]
+    [SerializeField] private GameObject notificationPanel;
     [SerializeField] private GameObject choiceRoot;
     [SerializeField] private TMP_Text promptText;
 
@@ -38,6 +39,7 @@ public class ResourceChoiceUI : MonoBehaviour
         this.canDrop = canDrop;
         this.canStore = canStore;
 
+        notificationPanel.SetActive(true);
         choiceRoot.SetActive(true);
 
         promptText.text = message;
@@ -62,6 +64,7 @@ public class ResourceChoiceUI : MonoBehaviour
 
     public void Hide()
     {
+        notificationPanel.SetActive(false);
         choiceRoot.SetActive(false);
     }
 

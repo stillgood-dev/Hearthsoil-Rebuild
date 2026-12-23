@@ -16,6 +16,7 @@ public class BedInteractController : MonoBehaviour
     {
         if (!other.CompareTag("Player")) return;
         sleepController?.SetPlayerInSleepZone(false);
+        sleepController?.ClearSleepChoice();
         sleepController = null;
     }
 }

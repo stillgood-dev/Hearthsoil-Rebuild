@@ -5395,6 +5395,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: MatriRita
       objectReference: {fileID: 0}
+    - target: {fileID: 1766800694614933512, guid: 61d2396b9ef288e42acfad5da703a457, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 2365268283194112628, guid: 61d2396b9ef288e42acfad5da703a457, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0.715
@@ -6216,6 +6220,10 @@ PrefabInstance:
     - target: {fileID: 1021859513952468278, guid: 014d0faf53466834fb7069c920d3e46c, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7580198819433931077, guid: 014d0faf53466834fb7069c920d3e46c, type: 3}
+      propertyPath: level
+      value: 100
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -8890,7 +8898,7 @@ Camera:
   far clip plane: 5000
   field of view: 40
   orthographic: 1
-  orthographic size: 2.035926
+  orthographic size: 1.8
   m_Depth: -1
   m_CullingMask:
     serializedVersion: 2
@@ -9672,7 +9680,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!114 &1762689165
 MonoBehaviour:
   m_ObjectHideFlags: 0

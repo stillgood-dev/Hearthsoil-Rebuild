@@ -51,8 +51,7 @@ public class PlayerActionCoordinator : MonoBehaviour
         // Sleep confirmation
         if (SleepPromptOpen)
         {
-            HandleSleep();
-            return true;
+            return HandleSleep();
         }
 
         // Notification while carrying
@@ -85,16 +84,7 @@ public class PlayerActionCoordinator : MonoBehaviour
     public bool HandleSleep()
     {
         if (sleepController == null) return false;
-        if (!sleepController.PlayerInSleepZone) return false;
-
-        if (sleepController.SleepPromptOpen)
-        {
-            sleepController.ConfirmSleepChoice();
-        } else
-        {
-            sleepController.ShowSleepChoices();
-        }
-            return true;
+        return sleepController.ConfirmSleep();
     }
 
 

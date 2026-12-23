@@ -12,6 +12,7 @@ public enum PlayerState
     Tilling, // walking while hoeing
     Notifying,
     Dialogue,
+    Sleeping,
     Inventory
 }
 
@@ -30,6 +31,7 @@ public class PlayerActionState : MonoBehaviour
         state == PlayerState.Tilling ||
         state == PlayerState.Carrying ||
         state == PlayerState.Notifying ||
+        state == PlayerState.Sleeping ||
         state == PlayerState.Inventory;
 
     public bool LockMovement =>
@@ -39,6 +41,7 @@ public class PlayerActionState : MonoBehaviour
         state == PlayerState.Hoeing ||
         state == PlayerState.Notifying ||
         state == PlayerState.Inventory ||
+        state == PlayerState.Sleeping ||
         state == PlayerState.Dialogue;
 
     public bool SlowSpeed =>

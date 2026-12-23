@@ -24,6 +24,7 @@ public class NotificationUI : MonoBehaviour
     public NotificationChoice CurrentChoice => currentChoice;
 
     [Header("UI References")]
+    [SerializeField] private GameObject notificationPanel;
     [SerializeField] private GameObject notificationRoot;
     [SerializeField] private GameObject affirmativeTextGO;
     [SerializeField] private GameObject negativeTextGO;
@@ -45,6 +46,7 @@ public class NotificationUI : MonoBehaviour
     public void Show(string message, NotificationType type = NotificationType.Information)
     {
         isOpen = true;
+        notificationPanel.SetActive(true);
         notificationRoot.SetActive(true);
         notificationText.text = message;
         notificationType = type;
@@ -72,6 +74,7 @@ public class NotificationUI : MonoBehaviour
     {
         isOpen = false;
         notificationRoot.SetActive(false);
+        notificationPanel.SetActive(false);
         affirmativeTextGO.SetActive(false);
         negativeTextGO.SetActive(false);    
        
