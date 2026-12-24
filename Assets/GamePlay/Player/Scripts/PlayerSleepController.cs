@@ -88,6 +88,8 @@ public class PlayerSleepController : MonoBehaviour
         // wait for the fade to black
         yield return fadeController.FadeToBlack(fadeDuration);
 
+        // advance the calendar one day
+        WorldTimeController.Instance.AdvanceToNextDay();
         // restore energy meter
         energyState.Restore(energyToRestore);
 
