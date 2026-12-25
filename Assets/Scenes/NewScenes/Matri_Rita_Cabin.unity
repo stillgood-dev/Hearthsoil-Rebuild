@@ -6278,10 +6278,6 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 7580198819433931077, guid: 014d0faf53466834fb7069c920d3e46c, type: 3}
-      propertyPath: level
-      value: 100
-      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -8955,7 +8951,7 @@ Camera:
   far clip plane: 5000
   field of view: 40
   orthographic: 1
-  orthographic size: 1.8
+  orthographic size: 2.035926
   m_Depth: -1
   m_CullingMask:
     serializedVersion: 2
