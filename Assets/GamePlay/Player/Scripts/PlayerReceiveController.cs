@@ -8,8 +8,6 @@ public class PlayerReceiveController : MonoBehaviour
 
     // object anchors for where the object appears on the player
     [SerializeField] private Transform receiveAnchor;
-    [SerializeField] private Transform receiveToolAnchor;
-    [SerializeField] private Transform anchorToUse;
 
     // player controllers
     [SerializeField] private PlayerActionState actionState; // what is the player currently doing?
@@ -83,8 +81,7 @@ public class PlayerReceiveController : MonoBehaviour
     // first interaction
     private bool ReceiveWhenEmpty()
     {
-        anchorToUse = receivableObject.IsTool ? receiveToolAnchor : receiveAnchor; // use the tool anchor if a tool, otherwise the receive anchor
-        string animationToShow = receivableObject.IsTool ? "ReceiveTool" : "Receive";
+        string animationToShow = "Receive";
 
         // Only check discovery for ordinary resources.
         if (!receivableObject.IsTool && !receivableObject.IsSatchel)
@@ -110,7 +107,7 @@ public class PlayerReceiveController : MonoBehaviour
         }
 
         animator.SetTrigger(animationToShow); // play appropriate receive animation
-        receivableObject.ReceiveObject(anchorToUse); // place object at appropriate receive anchor
+        receivableObject.ReceiveObject(receiveAnchor); // place object at appropriate receive anchor
         actionState.SetActionState(PlayerState.Receiving); // set player as busy receiving
         receivingObject = true; // store bool for next interaction
 

@@ -7,6 +7,7 @@ public class ReceivableObjectController : MonoBehaviour
 
     [Header("Object References")]
     [SerializeField] private GameObject receivableGameObject;
+    [Tooltip("Optional if sprites are different, otherwise just use the sprite attached to the game object")]
     [SerializeField] private SpriteRenderer worldSR;
     [SerializeField] private SpriteRenderer heldSR;
     [SerializeField] private bool isSatchel = false;

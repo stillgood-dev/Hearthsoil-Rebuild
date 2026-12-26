@@ -135,7 +135,7 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Player_Walk_North_Up1
+      name: Player_Walk_North_Left
       rect:
         serializedVersion: 2
         x: 0
@@ -157,7 +157,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Walk_North_Left
+      name: Player_Walk_North_Pass1
       rect:
         serializedVersion: 2
         x: 96
@@ -179,7 +179,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Walk_North_Up2
+      name: Player_Walk_North_Right
       rect:
         serializedVersion: 2
         x: 192
@@ -201,7 +201,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Walk_North_Right
+      name: Player_Walk_North_Pass2
       rect:
         serializedVersion: 2
         x: 288
@@ -226,7 +226,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: bd7e92d6b36f79d488d2518072600877
+    spriteID: 13f5f6cd45f90d34db100ec66f79ff0f
     internalID: 0
     vertices: []
     indices: 
@@ -238,10 +238,10 @@ TextureImporter:
       - key: SpriteEditor.SliceSettings
         value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":96.0,"y":96.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":7,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
-      Player_Walk_North_Left: -8266464210095996606
-      Player_Walk_North_Right: -1497014580624551324
-      Player_Walk_North_Up1: 2489758596453030851
-      Player_Walk_North_Up2: -7619483059521144480
+      Player_Walk_North_Left: 2489758596453030851
+      Player_Walk_North_Pass1: -8266464210095996606
+      Player_Walk_North_Pass2: -1497014580624551324
+      Player_Walk_North_Right: -7619483059521144480
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

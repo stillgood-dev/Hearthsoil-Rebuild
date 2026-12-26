@@ -227,23 +227,23 @@ MonoBehaviour:
       m_Sprite: {fileID: -2988235598456928464, guid: 24495d4b9e15e7947b1ec9a048f8ea0a, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: -2988235598456928464, guid: 24495d4b9e15e7947b1ec9a048f8ea0a, type: 3}
-    - m_Name: Player_Walk_North_Left
-      m_Hash: 886918285
+    - m_Name: Player_Walk_North_Pass1
+      m_Hash: 805296110
       m_Sprite: {fileID: -8266464210095996606, guid: 194eb1a10e2579d42b6d01658b3204e2, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: -8266464210095996606, guid: 194eb1a10e2579d42b6d01658b3204e2, type: 3}
-    - m_Name: Player_Walk_North_Up1
-      m_Hash: 400430840
+    - m_Name: Player_Walk_North_Left
+      m_Hash: 886918285
       m_Sprite: {fileID: 2489758596453030851, guid: 194eb1a10e2579d42b6d01658b3204e2, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: 2489758596453030851, guid: 194eb1a10e2579d42b6d01658b3204e2, type: 3}
-    - m_Name: Player_Walk_North_Right
-      m_Hash: 606394696
+    - m_Name: Player_Walk_North_Pass2
+      m_Hash: 922125908
       m_Sprite: {fileID: -1497014580624551324, guid: 194eb1a10e2579d42b6d01658b3204e2, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: -1497014580624551324, guid: 194eb1a10e2579d42b6d01658b3204e2, type: 3}
-    - m_Name: Player_Walk_North_Up2
-      m_Hash: 248989506
+    - m_Name: Player_Walk_North_Right
+      m_Hash: 606394696
       m_Sprite: {fileID: -7619483059521144480, guid: 194eb1a10e2579d42b6d01658b3204e2, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: -7619483059521144480, guid: 194eb1a10e2579d42b6d01658b3204e2, type: 3}
@@ -513,13 +513,58 @@ MonoBehaviour:
       m_Sprite: {fileID: 856286641319953747, guid: 66063b8c4764866418bd7ae0d76ad36d, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: 856286641319953747, guid: 66063b8c4764866418bd7ae0d76ad36d, type: 3}
-    - m_Name: Player_Walk_South_Right
-      m_Hash: 623328589
+    - m_Name: Player_Walk_South_Pass1
+      m_Hash: 788280299
       m_Sprite: {fileID: 4420240935771956598, guid: 66063b8c4764866418bd7ae0d76ad36d, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: 4420240935771956598, guid: 66063b8c4764866418bd7ae0d76ad36d, type: 3}
+    - m_Name: Player_Walk_South_Right
+      m_Hash: 623328589
+      m_Sprite: {fileID: -4488971474926693089, guid: 66063b8c4764866418bd7ae0d76ad36d, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -4488971474926693089, guid: 66063b8c4764866418bd7ae0d76ad36d, type: 3}
+    - m_Name: Player_Walk_South_Pass2
+      m_Hash: 938828369
+      m_Sprite: {fileID: 6038548460532738972, guid: 66063b8c4764866418bd7ae0d76ad36d, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 6038548460532738972, guid: 66063b8c4764866418bd7ae0d76ad36d, type: 3}
+    - m_Name: Player_Receive_0
+      m_Hash: 945997780
+      m_Sprite: {fileID: -6737737159643155416, guid: e7a3935b47b5e5d4bbebe08081b42ec8, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -6737737159643155416, guid: e7a3935b47b5e5d4bbebe08081b42ec8, type: 3}
+    - m_Name: Player_Receive_1
+      m_Hash: 258340674
+      m_Sprite: {fileID: -4177788424197346292, guid: e7a3935b47b5e5d4bbebe08081b42ec8, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -4177788424197346292, guid: e7a3935b47b5e5d4bbebe08081b42ec8, type: 3}
+    - m_Name: Player_Receive_2
+      m_Hash: 376219384
+      m_Sprite: {fileID: -7220357207181930371, guid: e7a3935b47b5e5d4bbebe08081b42ec8, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -7220357207181930371, guid: e7a3935b47b5e5d4bbebe08081b42ec8, type: 3}
+    - m_Name: Player_Hold_South_Default
+      m_Hash: 1028668918
+      m_Sprite: {fileID: -6619799604216646320, guid: dfce5a53ed7bd384a8f2b6dcff032b22, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -6619799604216646320, guid: dfce5a53ed7bd384a8f2b6dcff032b22, type: 3}
+    - m_Name: Player_Hold_South_Blink
+      m_Hash: 18565472
+      m_Sprite: {fileID: 3488310365883714894, guid: dfce5a53ed7bd384a8f2b6dcff032b22, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 3488310365883714894, guid: dfce5a53ed7bd384a8f2b6dcff032b22, type: 3}
+    - m_Name: Player_Hold_South_Breathe1
+      m_Hash: 433184099
+      m_Sprite: {fileID: -3024692079108413673, guid: dfce5a53ed7bd384a8f2b6dcff032b22, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -3024692079108413673, guid: dfce5a53ed7bd384a8f2b6dcff032b22, type: 3}
+    - m_Name: Player_Hold_South_Breathe2
+      m_Hash: 14191833
+      m_Sprite: {fileID: 6803860346284502011, guid: dfce5a53ed7bd384a8f2b6dcff032b22, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 6803860346284502011, guid: dfce5a53ed7bd384a8f2b6dcff032b22, type: 3}
     m_FromMain: 0
-    m_EntryOverrideCount: 53
+    m_EntryOverrideCount: 62
   - m_Name: East
     m_Hash: 400640276
     m_CategoryList: []
@@ -724,13 +769,23 @@ MonoBehaviour:
       m_Sprite: {fileID: -6293470995211443301, guid: 4c4c1bc163a78a049ab2e0ccd3c81a70, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: -6293470995211443301, guid: 4c4c1bc163a78a049ab2e0ccd3c81a70, type: 3}
-    - m_Name: Player_Walk_East_Right
-      m_Hash: 592525630
+    - m_Name: Player_Walk_East_Pass1
+      m_Hash: 680146840
       m_Sprite: {fileID: 2058422291988417745, guid: 4c4c1bc163a78a049ab2e0ccd3c81a70, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: 2058422291988417745, guid: 4c4c1bc163a78a049ab2e0ccd3c81a70, type: 3}
+    - m_Name: Player_Walk_East_Right
+      m_Hash: 592525630
+      m_Sprite: {fileID: 5446586624981790080, guid: 4c4c1bc163a78a049ab2e0ccd3c81a70, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 5446586624981790080, guid: 4c4c1bc163a78a049ab2e0ccd3c81a70, type: 3}
+    - m_Name: Player_Walk_East_Pass2
+      m_Hash: 830694946
+      m_Sprite: {fileID: 1211698626675021489, guid: 4c4c1bc163a78a049ab2e0ccd3c81a70, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 1211698626675021489, guid: 4c4c1bc163a78a049ab2e0ccd3c81a70, type: 3}
     m_FromMain: 0
-    m_EntryOverrideCount: 41
+    m_EntryOverrideCount: 43
   - m_Name: West
     m_Hash: 720928476
     m_CategoryList: []
@@ -935,13 +990,23 @@ MonoBehaviour:
       m_Sprite: {fileID: -2549929141604420014, guid: 55f18134344dbfe4989bb538040a1361, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: -2549929141604420014, guid: 55f18134344dbfe4989bb538040a1361, type: 3}
-    - m_Name: Player_Walk_West_Right
-      m_Hash: 501627367
+    - m_Name: Player_Walk_West_Pass1
+      m_Hash: 373110593
       m_Sprite: {fileID: 3864321658725642820, guid: 55f18134344dbfe4989bb538040a1361, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: 3864321658725642820, guid: 55f18134344dbfe4989bb538040a1361, type: 3}
+    - m_Name: Player_Walk_West_Right
+      m_Hash: 501627367
+      m_Sprite: {fileID: 6004550857443564396, guid: 55f18134344dbfe4989bb538040a1361, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 6004550857443564396, guid: 55f18134344dbfe4989bb538040a1361, type: 3}
+    - m_Name: Player_Walk_West_Pass2
+      m_Hash: 255092475
+      m_Sprite: {fileID: 5438533658797085671, guid: 55f18134344dbfe4989bb538040a1361, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 5438533658797085671, guid: 55f18134344dbfe4989bb538040a1361, type: 3}
     m_FromMain: 0
-    m_EntryOverrideCount: 41
+    m_EntryOverrideCount: 43
   m_PrimaryLibraryGUID: 
-  m_ModificationHash: 639338102809815021
+  m_ModificationHash: 639338914872920536
   m_Version: 1

@@ -8,6 +8,12 @@ TextureImporter:
   - first:
       213: 2058422291988417745
     second: Player_Walk_East_1
+  - first:
+      213: 5446586624981790080
+    second: Player_Walk_East_2
+  - first:
+      213: 1211698626675021489
+    second: Player_Walk_East_3
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -151,7 +157,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Walk_East_Right
+      name: Player_Walk_East_Pass1
       rect:
         serializedVersion: 2
         x: 96
@@ -172,11 +178,55 @@ TextureImporter:
       indices: 
       edges: []
       weights: []
+    - serializedVersion: 2
+      name: Player_Walk_East_Right
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 96
+        height: 96
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08dee6c9da9269b40800000000000000
+      internalID: 5446586624981790080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Walk_East_Pass2
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 0
+        width: 96
+        height: 96
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b61bc92b71d0d010800000000000000
+      internalID: 1211698626675021489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     outline: []
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 3d78f1f5c32d95d4c8907bea695b6cc6
+    spriteID: 66eeb96795cab8046be03f48c1f3067f
     internalID: 0
     vertices: []
     indices: 
@@ -189,7 +239,9 @@ TextureImporter:
         value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":96.0,"y":96.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":7,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
       Player_Walk_East_Left: -6293470995211443301
-      Player_Walk_East_Right: 2058422291988417745
+      Player_Walk_East_Pass1: 2058422291988417745
+      Player_Walk_East_Pass2: 1211698626675021489
+      Player_Walk_East_Right: 5446586624981790080
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
