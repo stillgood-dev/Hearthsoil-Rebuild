@@ -2568,15 +2568,35 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2044469385960252916, guid: 014d0faf53466834fb7069c920d3e46c, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -0.02
+      value: -0.034
       objectReference: {fileID: 0}
     - target: {fileID: 2044469385960252916, guid: 014d0faf53466834fb7069c920d3e46c, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.78
+      value: 0.844
+      objectReference: {fileID: 0}
+    - target: {fileID: 2670102063151453681, guid: 014d0faf53466834fb7069c920d3e46c, type: 3}
+      propertyPath: southOffset.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3978414546688770538, guid: 014d0faf53466834fb7069c920d3e46c, type: 3}
+      propertyPath: equippedTool
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 5593566174610808494, guid: 014d0faf53466834fb7069c920d3e46c, type: 3}
+      propertyPath: m_labelHash
+      value: 2.8521648e-38
       objectReference: {fileID: 0}
     - target: {fileID: 6048135362091091654, guid: 014d0faf53466834fb7069c920d3e46c, type: 3}
       propertyPath: hasSatchel
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7351036259826570358, guid: 014d0faf53466834fb7069c920d3e46c, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -0.01
+      objectReference: {fileID: 0}
+    - target: {fileID: 7351036259826570358, guid: 014d0faf53466834fb7069c920d3e46c, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.35
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects:
