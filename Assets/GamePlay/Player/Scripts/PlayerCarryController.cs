@@ -87,10 +87,14 @@ public class PlayerCarryController : MonoBehaviour
             Debug.LogError("PlayerNeedState for energy not wired up", this);
             return;
         }
+
+        if (holdAnchor != null)
+            baseHoldPosition = holdAnchor.localPosition;
     }
 
     // Always update the hold anchor and object sorting when carrying
-    private void Update()
+    // use LateUpdate() to ensure the animator has finished evaluating
+    private void LateUpdate()
     {
         facing = playerController.Facing;
         if (isCarrying)
@@ -239,6 +243,7 @@ public class PlayerCarryController : MonoBehaviour
         }
 
         holdAnchor.localPosition = baseHoldPosition + facingOffset;
+
     }
 
     // adjust the object sorting position and layer when the player is carrying

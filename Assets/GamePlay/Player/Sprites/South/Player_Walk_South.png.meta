@@ -160,7 +160,7 @@ TextureImporter:
       name: Player_Walk_South_Pass1
       rect:
         serializedVersion: 2
-        x: 96
+        x: 192
         y: 0
         width: 96
         height: 96
@@ -182,7 +182,7 @@ TextureImporter:
       name: Player_Walk_South_Right
       rect:
         serializedVersion: 2
-        x: 192
+        x: 288
         y: 0
         width: 96
         height: 96
@@ -204,7 +204,7 @@ TextureImporter:
       name: Player_Walk_South_Pass2
       rect:
         serializedVersion: 2
-        x: 288
+        x: 384
         y: 0
         width: 96
         height: 96
@@ -218,6 +218,28 @@ TextureImporter:
       bones: []
       spriteID: c9b290dc4db3dc350800000000000000
       internalID: 6038548460532738972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Walk_South_Blink
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 0
+        width: 96
+        height: 96
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aab18e6f9b6c272469a3fd40c8b328b7
+      internalID: 1452110777
       vertices: []
       indices: 
       edges: []
@@ -236,8 +258,9 @@ TextureImporter:
     spriteCustomMetadata:
       entries:
       - key: SpriteEditor.SliceSettings
-        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":96.0,"y":96.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":7,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":96.0,"y":96.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.0},"autoSlicingMethod":1,"spriteAlignment":7,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
+      Player_Walk_South_Blink: 1452110777
       Player_Walk_South_Left: 856286641319953747
       Player_Walk_South_Pass1: 4420240935771956598
       Player_Walk_South_Pass2: 6038548460532738972

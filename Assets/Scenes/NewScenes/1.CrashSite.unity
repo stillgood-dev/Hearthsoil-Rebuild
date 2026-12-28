@@ -2575,6 +2575,18 @@ PrefabInstance:
       value: 0.844
       objectReference: {fileID: 0}
     - target: {fileID: 2670102063151453681, guid: 014d0faf53466834fb7069c920d3e46c, type: 3}
+      propertyPath: eastOffset.y
+      value: 0.05
+      objectReference: {fileID: 0}
+    - target: {fileID: 2670102063151453681, guid: 014d0faf53466834fb7069c920d3e46c, type: 3}
+      propertyPath: westOffset.y
+      value: 0.05
+      objectReference: {fileID: 0}
+    - target: {fileID: 2670102063151453681, guid: 014d0faf53466834fb7069c920d3e46c, type: 3}
+      propertyPath: northOffset.y
+      value: 0.3
+      objectReference: {fileID: 0}
+    - target: {fileID: 2670102063151453681, guid: 014d0faf53466834fb7069c920d3e46c, type: 3}
       propertyPath: southOffset.y
       value: 0
       objectReference: {fileID: 0}
@@ -2584,7 +2596,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5593566174610808494, guid: 014d0faf53466834fb7069c920d3e46c, type: 3}
       propertyPath: m_labelHash
-      value: 2.8521648e-38
+      value: 1.287856e-20
       objectReference: {fileID: 0}
     - target: {fileID: 6048135362091091654, guid: 014d0faf53466834fb7069c920d3e46c, type: 3}
       propertyPath: hasSatchel
